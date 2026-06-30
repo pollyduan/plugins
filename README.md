@@ -88,6 +88,17 @@ OpenCode 平台相关插件。
 - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
 - [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting)
 
+## 推荐官方优秀插件
+
+以下插件来自 Oh My Zsh 官方仓库，功能实用，推荐安装使用：
+
+| 插件 | 描述 |
+|------|------|
+| `sudo` | 在命令历史中选中普通命令，双击 `Esc` 即可自动在命令前添加 `sudo` 重新执行 |
+| `extract` | 提供统一的解压命令 `x` 或 `extract`，支持 tar、gz、zip、rar、7z 等常见格式，所有压缩文件都自动解压到当前目录 |
+| `z` | 智能目录跳转插件，记录访问历史，输入部分路径即可快速 cd 到目标目录 |
+| `tmux` | 提供 tmux 快捷键增强|
+
 ## 许可证
 
 各插件采用其各自的许可证。详情请参阅各插件目录下的 LICENSE 文件。

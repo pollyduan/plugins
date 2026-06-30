@@ -88,6 +88,17 @@ Plugins related to the OpenCode platform.
 - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
 - [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting)
 
+## Recommended Official Plugins
+
+The following plugins are from the official Oh My Zsh repository and are highly recommended:
+
+| Plugin | Description |
+|--------|-------------|
+| `sudo` | When viewing command history, double-tap `Esc` on a command to automatically prepend `sudo` and re-execute it |
+| `extract` | Provides a unified extraction command `x` or `extract`, supporting tar, gz, zip, rar, 7z, and other common formats; all archives are extracted to the current directory |
+| `z` | Smart directory jump plugin that tracks visited directories, allowing fast `cd` with partial path input |
+| `tmux` | Provides tmux shortcut key enhancements |
+
 ## License
 
 Each plugin is licensed under its respective license. Please refer to the LICENSE file in each plugin's directory for details.
